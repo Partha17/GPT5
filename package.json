@@ -1,0 +1,22 @@
+{
+  "name": "gpt5-multitenant-commerce",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Multi-tenant, multi-language commerce platform (Org -> Tenant) with global catalog and user management.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @gpt5/core && npm run build -w @gpt5/api && npm run build -w @gpt5/web",
+    "dev": "npm run dev -w @gpt5/api",
+    "dev:web": "npm run dev -w @gpt5/web",
+    "typecheck": "npm run typecheck -w @gpt5/core && npm run typecheck -w @gpt5/api && npm run typecheck -w @gpt5/web"
+  },
+  "engines": {
+    "node": ">=18.18.0",
+    "npm": ">=9.0.0"
+  },
+  "packageManager": "npm@10.8.1",
+  "license": "MIT"
+}
